@@ -1,0 +1,114 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    height: 100vh;  /* Ketinggian 1 layar device */
+    width: 100%; /* Lebar full */
+    background-image: url('bg.jpeg'); /* Background gambar */
+    background-position: center; /* Posisi background di tengah  */
+    background-size: cover; /*Background full  */
+    background-repeat: no-repeat; /* Background tidak berulang  */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+.profil{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+.profil img{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+}
+
+.profil h1{
+    color: white;
+    /* background-color: black; */
+    /* padding: 5px; */
+    /* border-radius: 6px; */
+    font-size: 2rem;
+}
+
+.social{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 12px;
+    font-size: 0.7rem;
+}
+
+.social h1{
+    color: white;
+    font-size: 1.5rem;
+}
+
+.social a{
+    text-decoration: none;
+    color: black;
+}
+
+
+/* Button */
+.sosmed{
+    background-color: #FFFFFF;
+    width: 250px;
+    height: 4vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    border-radius: 6px;
+    padding: 3px;
+}
+
+.sosmed i{
+    position: absolute;
+    left: 8px;
+    font-size: 1.2rem;
+}
+
+
+.sosmed:hover{
+    background-color: blueviolet;
+    color: white;
+    transition: 0.5s;
+}
+
+
+
+
+
+/* FONT */
+.fontsaya {
+  font-family: "Cherry Cream Soda", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 1rem;
+}
+
+
+
+.open-sans {
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-size: 1rem;
+  font-variation-settings:
+    "wdth" 100;
+}
